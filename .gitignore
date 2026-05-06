@@ -1,0 +1,33 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*.log
+
+# NLP cache (large pre-computed files)
+cache/
+
+# Generated dataset (reproducible from generate_data.py)
+data/reviews.csv
+
+# Models downloaded by HuggingFace / spaCy
+.model_cache/
+
+# Environment
+.env
+.env.local
+
+# macOS
+.DS_Store
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editor
+.vscode/
+.idea/
